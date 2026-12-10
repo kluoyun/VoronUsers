@@ -29,3 +29,9 @@
 | screw nut | M3 Brass heatstake inserts - short M3x5x4 | 4 |
 
 ---
+
+## Model preview
+
+![V0 Fly-Gemini model preview](./cad-preview.webp)
+
+*STL mesh preview; representative component or variant, not a print photograph. Rendered from the published model files; not a print photograph.*
